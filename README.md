@@ -1,6 +1,6 @@
 # Hi, I'm Daniel Mudhombozi 👋
 
-**Full-stack software engineer** in Harare, Zimbabwe, and founder of **MudhoTech Solutions**.
+**Full-stack software engineer** in Harare, Zimbabwe, and founder of **MudhoTech Solutions**.  
 University of Zimbabwe, BSc (Hons) Software Engineering, Class of 2025.
 
 I build complete systems, from the first specification to a deployed product, for schools, businesses, farmers and research teams.
@@ -23,10 +23,10 @@ I build complete systems, from the first specification to a deployed product, fo
 
 ## Tech I use
 
-**Languages:** Python · TypeScript · JavaScript · Java · Dart · SQL
-**Frontend:** React · Next.js · Tailwind CSS · Ionic · Flutter
-**Backend:** Django / DRF · Spring Boot · Celery · REST APIs
-**Data & AI:** PostgreSQL · Redis · pgvector · TensorFlow · scikit-learn · OR-Tools
-**DevOps:** Docker · GitHub Actions · Nginx · AWS
+- **Languages:** Python · TypeScript · JavaScript · Java · Dart · SQL
+- **Frontend:** React · Next.js · Tailwind CSS · Ionic · Flutter
+- **Backend:** Django / DRF · Spring Boot · Celery · REST APIs
+- **Data & AI:** PostgreSQL · Redis · pgvector · TensorFlow · scikit-learn · OR-Tools
+- **DevOps:** Docker · GitHub Actions · Nginx · AWS
 
 📫 Open to full-time roles, freelance projects and new product ideas.
